@@ -1,0 +1,13 @@
+{
+    "name": "cashu-recover",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node recover.js"
+    },
+    "dependencies": {
+        "@cashu/cashu-ts": "^2.5.2",
+        "@scure/bip39": "^1.3.0"
+    }
+}
